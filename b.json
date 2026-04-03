@@ -1,0 +1,553 @@
+{
+    "core_lab_sites": {
+        "questions": [
+            {
+                "question": "SiteName",
+                "answer_type": "Geographic location where core network lab equipment is deployed",
+                "constraints": {
+                    "is_required": true
+                }
+            },
+            {
+                "question": "Number of Instance",
+                "answer_type": "integer",
+                "constraints": {
+                    "max": "not defined",
+                    "min": 1,
+                    "is_required": true
+                }
+            }
+        ]
+    },
+    "infrastructure": {
+        "CNIS": "True/False",
+        "NFVI": "True/False"
+    },
+    "radio_lab_sites": {
+        "questions": [
+            {
+                "question": "SiteName",
+                "answer_type": "Geographic location where radio lab equipment is deployed",
+                "constraints": {
+                    "is_required": true
+                }
+            },
+            {
+                "question": "HardwareType",
+                "answer_type": "Type of radio access network hardware (e.g., eNodeB, gNodeB)",
+                "constraints": {
+                    "is_required": true
+                }
+            }
+        ]
+    },
+    "production_sites": {
+        "questions": [
+            {
+                "question": "SiteName",
+                "answer_type": "Geographic location where production telecom hardware is deployed",
+                "constraints": {
+                    "is_required": true
+                }
+            },
+            {
+                "question": "Number of Instance",
+                "answer_type": "integer",
+                "constraints": {
+                    "max": "not defined",
+                    "min": 1,
+                    "is_required": true
+                }
+            }
+        ]
+    },
+    "supporting_functions": [
+        {
+            "function": "Ericsson Network Manager (ENM)",
+            "versions": [
+                {
+                    "library": "EN/LZN 703 0205 R192A",
+                    "parsed_version": "25.14",
+                    "version_with_desc": "Ericsson Network Manager, ENM, AOM 901 151 25.14.0"
+                },
+                {
+                    "library": "EN/LZN 703 0220 R2EN",
+                    "parsed_version": "25.13",
+                    "version_with_desc": "ENM Online Help, AOM 901 151 25.13.0"
+                },
+                {
+                    "library": "EN/LZN 703 0205 R190A",
+                    "parsed_version": "25.12",
+                    "version_with_desc": "Ericsson Network Manager, ENM, AOM 901 151 25.12.0"
+                }
+            ]
+        },
+        {
+            "function": "Network License Server (NeLS)",
+            "versions": [
+                {
+                    "library": "EN/LZN 765 0225/2 R24A",
+                    "parsed_version": "2.23",
+                    "version_with_desc": "NeLS 2.23, Ericsson Internal Support"
+                },
+                {
+                    "library": "EN/LZN 765 0225/2 R23A",
+                    "parsed_version": "2.22",
+                    "version_with_desc": "NeLS 2.22, Ericsson Internal Support"
+                },
+                {
+                    "library": "EN/LZN 765 0225/2 R22A",
+                    "parsed_version": "2.21",
+                    "version_with_desc": "NeLS 2.21, Ericsson Internal Support"
+                }
+            ]
+        },
+        {
+            "function": "Ericsson Dynamic Activation (EDA2)"
+        },
+        {
+            "function": "Evolved Virtual Network Function Manager (EVNFM)"
+        },
+        {
+            "function": "Core Network Operations Manager (CNOM)"
+        },
+        {
+            "function": "Customer Access and Security Customer Side (CAS-C)"
+        },
+        {
+            "function": "Ericsson Security Manager (ESM)"
+        },
+        {
+            "function": "Data Center Gateway (DC-GW)"
+        },
+        {
+            "function": "Security Gateway (SEG)"
+        }
+    ],
+    "network_technology_catalog": [
+        {
+            "product_details": [
+                {
+                    "product": "Packet Core Controller (PCC)",
+                    "versions": [
+                        {
+                            "library": "EN/LZN 704 0261/1 R40C",
+                            "parsed_version": "1.39",
+                            "version_with_desc": "Packet Core Controller (PCC) 1.39, Ericsson Internal Support"
+                        },
+                        {
+                            "library": "EN/LZN 704 0261/1 R40A",
+                            "parsed_version": "1.39",
+                            "version_with_desc": "Packet Core Controller (PCC) 1.39 Pre-Delivery, Ericsson Internal Support"
+                        },
+                        {
+                            "library": "EN/LZN 704 0261/1 R39C",
+                            "parsed_version": "1.38",
+                            "version_with_desc": "Packet Core Controller (PCC) 1.38, Ericsson Internal Support"
+                        }
+                    ],
+                    "network_function": [
+                        "Mobility Management Entity (MME)",
+                        "Serving Gateway Control-plane (SGW-C)",
+                        "PDN Gateway Control Plane (PGW-C)"
+                    ]
+                },
+                {
+                    "product": "Packet Core Gateway (PCG)",
+                    "versions": [
+                        {
+                            "library": "EN/LZN 704 0264/2 R30A",
+                            "parsed_version": "1.31",
+                            "version_with_desc": "Packet Core Gateway (PCG) 1.31 Pre-Delivery, Ericsson Internal Support"
+                        },
+                        {
+                            "library": "EN/LZN 704 0264/2 R29B",
+                            "parsed_version": "1.30",
+                            "version_with_desc": "Packet Core Gateway (PCG) 1.30, Ericsson Internal Support"
+                        },
+                        {
+                            "library": "EN/LZN 704 0264/2 R28C",
+                            "parsed_version": "1.29",
+                            "version_with_desc": "Packet Core Gateway (PCG) 1.29, Ericsson Internal Support"
+                        }
+                    ],
+                    "network_function": [
+                        "Serving Gateway Userplane (SGW-U)",
+                        "PDN Gateway Userplane (PGW-U)"
+                    ]
+                },
+                {
+                    "product": "Cloud Core Subscription Manager (CCSM)",
+                    "versions": [
+                        {
+                            "library": "EN/LZN 702 0559/1 R16B",
+                            "parsed_version": "1.15",
+                            "version_with_desc": "Cloud Core Subscription Manager (CCSM) 1.15 EP1, Ericsson Internal Support"
+                        },
+                        {
+                            "library": "EN/LZN 702 0559/1 R16A",
+                            "parsed_version": "1.15",
+                            "version_with_desc": "Cloud Core Subscription Manager (CCSM) 1.15, Ericsson Internal Support"
+                        },
+                        {
+                            "library": "EN/LZN 702 0559/1 R15C",
+                            "parsed_version": "1.14",
+                            "version_with_desc": "Cloud Core Subscription Manager (CCSM) 1.14 EP2, Ericsson Internal Support"
+                        }
+                    ],
+                    "network_function": [
+                        "Equipment Identity Registry (EIR)"
+                    ]
+                },
+                {
+                    "product": "Cloud Core Policy Controller (CCPC)",
+                    "versions": [
+                        {
+                            "library": "EN/LZN 702 0566/1 R123C",
+                            "parsed_version": "1.20",
+                            "version_with_desc": "Cloud Core Policy Controller (CCPC) 1.20, Ericsson Internal Support"
+                        },
+                        {
+                            "library": "EN/LZN 702 0566/1 R123A",
+                            "parsed_version": "not available",
+                            "version_with_desc": "Cloud Core Policy Controller (CCPC) Drop 122, Ericsson Internal Support"
+                        },
+                        {
+                            "library": "EN/LZN 702 0566/1 R122A",
+                            "parsed_version": "not available",
+                            "version_with_desc": "Cloud Core Policy Controller (CCPC) Drop 121, Ericsson Internal Support"
+                        }
+                    ],
+                    "network_function": [
+                        "Policy and Charging Rule Function (PCRF)"
+                    ]
+                },
+                {
+                    "product": "Signaling Controller (SC)",
+                    "versions": [
+                        {
+                            "library": "EN/LZN 794 0001/2 R20C",
+                            "parsed_version": "1.17",
+                            "version_with_desc": "Signaling Controller (SC) 1.17, Ericsson Internal Support"
+                        },
+                        {
+                            "library": "EN/LZN 794 0001/2 R19B",
+                            "parsed_version": "1.16",
+                            "version_with_desc": "Signaling Controller (SC) 1.16, Ericsson Internal Support"
+                        },
+                        {
+                            "library": "EN/LZN 794 0001/2 R18F",
+                            "parsed_version": "1.15",
+                            "version_with_desc": "Signaling Controller (SC) 1.15, Ericsson Internal Support"
+                        }
+                    ],
+                    "network_function": [
+                        "Diameter Agent (DA)",
+                        "Diameter Edge Agent (DEA)",
+                        "Diameter Routing Agent (DRA)"
+                    ]
+                },
+                {
+                    "product": "Cloud Core Data Storage Manager (CCDM)",
+                    "versions": [
+                        {
+                            "library": "EN/LZN 702 0555/1 R15B",
+                            "parsed_version": "1.14",
+                            "version_with_desc": "Cloud Core Data-Storage Manager (CCDM) 1.14, Ericsson Internal Support"
+                        },
+                        {
+                            "library": "EN/LZN 702 0555/1 R15A",
+                            "parsed_version": "1.14",
+                            "version_with_desc": "Cloud Core Data-Storage Manager (CCDM) 1.14, Ericsson Internal Support"
+                        },
+                        {
+                            "library": "EN/LZN 702 0555/1 R14F",
+                            "parsed_version": "1.13",
+                            "version_with_desc": "Cloud Core Data-Storage Manager (CCDM) 1.13 CP1, Ericsson Internal Support"
+                        }
+                    ],
+                    "network_function": [
+                        "User Data Repository (UDR)"
+                    ]
+                }
+            ],
+            "network_technology": "4G"
+        },
+        {
+            "product_details": [
+                {
+                    "product": "Packet Core Controller (PCC)",
+                    "versions": [
+                        {
+                            "library": "EN/LZN 704 0261/1 R40C",
+                            "parsed_version": "1.39",
+                            "version_with_desc": "Packet Core Controller (PCC) 1.39, Ericsson Internal Support"
+                        },
+                        {
+                            "library": "EN/LZN 704 0261/1 R40A",
+                            "parsed_version": "1.39",
+                            "version_with_desc": "Packet Core Controller (PCC) 1.39 Pre-Delivery, Ericsson Internal Support"
+                        },
+                        {
+                            "library": "EN/LZN 704 0261/1 R39C",
+                            "parsed_version": "1.38",
+                            "version_with_desc": "Packet Core Controller (PCC) 1.38, Ericsson Internal Support"
+                        }
+                    ],
+                    "network_function": [
+                        "Access and mobility management function (AMF)",
+                        "Session management Function (SMF)"
+                    ]
+                },
+                {
+                    "product": "Packet Core Gateway (PCG)",
+                    "versions": [
+                        {
+                            "library": "EN/LZN 704 0264/2 R30A",
+                            "parsed_version": "1.31",
+                            "version_with_desc": "Packet Core Gateway (PCG) 1.31 Pre-Delivery, Ericsson Internal Support"
+                        },
+                        {
+                            "library": "EN/LZN 704 0264/2 R29B",
+                            "parsed_version": "1.30",
+                            "version_with_desc": "Packet Core Gateway (PCG) 1.30, Ericsson Internal Support"
+                        },
+                        {
+                            "library": "EN/LZN 704 0264/2 R28C",
+                            "parsed_version": "1.29",
+                            "version_with_desc": "Packet Core Gateway (PCG) 1.29, Ericsson Internal Support"
+                        }
+                    ],
+                    "network_function": [
+                        "User Plane Function (UPF)"
+                    ]
+                },
+                {
+                    "product": "Cloud Core Resource Controller (CCRC)",
+                    "versions": [
+                        {
+                            "library": "EN/LZN 702 0557/1 R19A",
+                            "parsed_version": "1.18",
+                            "version_with_desc": "Cloud Core Resource Controller (CCRC) 1.18, Ericsson Internal Support"
+                        },
+                        {
+                            "library": "EN/LZN 702 0557/1 R18A",
+                            "parsed_version": "1.17",
+                            "version_with_desc": "Cloud Core Resource Controller (CCRC) 1.17, Ericsson Internal Support"
+                        },
+                        {
+                            "library": "EN/LZN 702 0557/1 R122A",
+                            "parsed_version": "1.19",
+                            "version_with_desc": "Cloud Core Resource Controller (CCRC) 1.19 Drop121, Ericsson Internal Support"
+                        }
+                    ],
+                    "network_function": [
+                        "Network Slice Selection Function (NSSF)",
+                        "Network Repository Function (NRF)"
+                    ]
+                },
+                {
+                    "product": "Cloud Core Subscription Manager (CCSM)",
+                    "versions": [
+                        {
+                            "library": "EN/LZN 702 0559/1 R16B",
+                            "parsed_version": "1.15",
+                            "version_with_desc": "Cloud Core Subscription Manager (CCSM) 1.15 EP1, Ericsson Internal Support"
+                        },
+                        {
+                            "library": "EN/LZN 702 0559/1 R16A",
+                            "parsed_version": "1.15",
+                            "version_with_desc": "Cloud Core Subscription Manager (CCSM) 1.15, Ericsson Internal Support"
+                        },
+                        {
+                            "library": "EN/LZN 702 0559/1 R15C",
+                            "parsed_version": "1.14",
+                            "version_with_desc": "Cloud Core Subscription Manager (CCSM) 1.14 EP2, Ericsson Internal Support"
+                        }
+                    ],
+                    "network_function": [
+                        "Unified Data Management (UDM)",
+                        "Authentication Server Function (AUSF)",
+                        "Equipment Identity Registry (EIR)"
+                    ]
+                },
+                {
+                    "product": "Cloud Core Policy Controller (CCPC)",
+                    "versions": [
+                        {
+                            "library": "EN/LZN 702 0566/1 R123C",
+                            "parsed_version": "1.20",
+                            "version_with_desc": "Cloud Core Policy Controller (CCPC) 1.20, Ericsson Internal Support"
+                        },
+                        {
+                            "library": "EN/LZN 702 0566/1 R123A",
+                            "parsed_version": "not available",
+                            "version_with_desc": "Cloud Core Policy Controller (CCPC) Drop 122, Ericsson Internal Support"
+                        },
+                        {
+                            "library": "EN/LZN 702 0566/1 R122A",
+                            "parsed_version": "not available",
+                            "version_with_desc": "Cloud Core Policy Controller (CCPC) Drop 121, Ericsson Internal Support"
+                        }
+                    ],
+                    "network_function": [
+                        "Policy Control Function (PCF)"
+                    ]
+                },
+                {
+                    "product": "Cloud Core Exposure Server (CCES)",
+                    "versions": [
+                        {
+                            "library": "EN/LZN 702 0575/1 R126A",
+                            "parsed_version": "1.19",
+                            "version_with_desc": "CCES Library for Verizon 1.19 Drop 125, Ericsson Internal Support"
+                        },
+                        {
+                            "library": "EN/LZN 702 0575/1 R125A",
+                            "parsed_version": "1.19",
+                            "version_with_desc": "CCES Library for Verizon 1.19 Drop 124, Ericsson Internal Support"
+                        },
+                        {
+                            "library": "EN/LZN 702 0575/1 R123A",
+                            "parsed_version": "1.19",
+                            "version_with_desc": "CCES Library for Verizon 1.19 Drop 122, Ericsson Internal Support"
+                        }
+                    ],
+                    "network_function": [
+                        "Network Exposure Function (NEF)"
+                    ]
+                },
+                {
+                    "product": "Signaling Controller (SC)",
+                    "versions": [
+                        {
+                            "library": "EN/LZN 794 0001/2 R20C",
+                            "parsed_version": "1.17",
+                            "version_with_desc": "Signaling Controller (SC) 1.17, Ericsson Internal Support"
+                        },
+                        {
+                            "library": "EN/LZN 794 0001/2 R19B",
+                            "parsed_version": "1.16",
+                            "version_with_desc": "Signaling Controller (SC) 1.16, Ericsson Internal Support"
+                        },
+                        {
+                            "library": "EN/LZN 794 0001/2 R18F",
+                            "parsed_version": "1.15",
+                            "version_with_desc": "Signaling Controller (SC) 1.15, Ericsson Internal Support"
+                        }
+                    ],
+                    "network_function": [
+                        "Security Edge Protection Proxy (SEPP)",
+                        "Binding Support Function (BSF)",
+                        "Service Communication Proxy (SCP)"
+                    ]
+                },
+                {
+                    "product": "Cloud Core Data Storage Manager (CCDM)",
+                    "versions": [
+                        {
+                            "library": "EN/LZN 702 0555/1 R15B",
+                            "parsed_version": "1.14",
+                            "version_with_desc": "Cloud Core Data-Storage Manager (CCDM) 1.14, Ericsson Internal Support"
+                        },
+                        {
+                            "library": "EN/LZN 702 0555/1 R15A",
+                            "parsed_version": "1.14",
+                            "version_with_desc": "Cloud Core Data-Storage Manager (CCDM) 1.14, Ericsson Internal Support"
+                        },
+                        {
+                            "library": "EN/LZN 702 0555/1 R14F",
+                            "parsed_version": "1.13",
+                            "version_with_desc": "Cloud Core Data-Storage Manager (CCDM) 1.13 CP1, Ericsson Internal Support"
+                        }
+                    ],
+                    "network_function": [
+                        "User Data Repository (UDR)"
+                    ]
+                }
+            ],
+            "network_technology": "5G"
+        }
+    ],
+    "product_specific_configurations": [
+        {
+            "product": "Packet Core Gateway (PCG)",
+            "applies_to": [
+                "4G",
+                "5G"
+            ],
+            "configuration_type": "bfd_mode_recommendation"
+        },
+        {
+            "product": "Packet Core Gateway (PCG)",
+            "applies_to": [
+                "4G",
+                "5G"
+            ],
+            "UPF_SELECTION_Pool (User Plane Function Selection Pool)": [
+                {
+                    "MBB (mobile broadband)": [
+                        "Existing strategy",
+                        "Location",
+                        "DNN, Location",
+                        "Slice, Location",
+                        "DNN, Slice, Location",
+                        "Default user plane pool",
+                        "DNN",
+                        "Slice",
+                        "DNN, Slice"
+                    ]
+                },
+                {
+                    "IMS(IP Multimedia Subsystem)": [
+                        "Existing strategy",
+                        "Location",
+                        "DNN, Location",
+                        "Slice, Location",
+                        "DNN, Slice, Location",
+                        "Default user plane pool",
+                        "DNN",
+                        "Slice",
+                        "DNN, Slice"
+                    ]
+                },
+                {
+                    "Gaming": [
+                        "Existing strategy",
+                        "Default user plane pool",
+                        "DNN",
+                        "Slice",
+                        "Slice, DNN"
+                    ]
+                },
+                {
+                    "Enterprise": [
+                        "Existing strategy",
+                        "Default user plane pool",
+                        "DNN",
+                        "Slice",
+                        "Slice, NN"
+                    ]
+                },
+                {
+                    "IoT (Internet of Things)": [
+                        "Existing strategy",
+                        "Default user plane pool",
+                        "DNN",
+                        "Slice",
+                        "Slice, DNN"
+                    ]
+                },
+                {
+                    "MCC (mission critical comm)": [
+                        "Existing strategy",
+                        "Default user plane pool",
+                        "DNN",
+                        "Slice",
+                        "Slice, DNN"
+                    ]
+                }
+            ]
+        }
+    ]
+}
